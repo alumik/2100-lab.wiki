@@ -1,1 +1,1 @@
-Welcome to the 2100_lab_website wiki!
+欢迎来到“2100 实验室” Wiki主页。
